@@ -149,3 +149,17 @@ A map looks similar to a struct, but the keys are also values instead of identif
     'd': 100,
 }
 ```
+
+### Comments
+
+Comments are denoted by `//`, wherever this appears indicates the rest of the line is a comment.
+
+### Examples
+
+```rust
+// This is a comment.
+(
+    field_name: 3.4, //This is another comment.
+    b: 'b',
+)
+```
