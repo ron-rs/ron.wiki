@@ -150,7 +150,7 @@ A map looks similar to a struct, but the keys are also values instead of identif
 }
 ```
 
-### Comments
+## Comments
 
 Comments are denoted by `//`, wherever this appears indicates the rest of the line is a comment.
 
