@@ -3,7 +3,7 @@ Welcome to the RON wiki, which tries to give a very basic specification for the 
 
 ## Structs
 
-Structs with named fields can optionally start with their type name. The fields of the struct are wrapped with brackets (`(` and `)`). A trailing comma is required, unless the struct is empty (see the last example in this section).
+Structs with named fields can optionally start with their type name. The fields of the struct are wrapped with brackets (`(` and `)`). Trailing commas are (like everywhere else) allowed.
 
 ### Examples
 
@@ -78,7 +78,7 @@ A tuple struct can be defined like this:
 struct TupleStruct(f32, bool, String);
 ```
 
-The RON version looks pretty much the same, but the name is optional. Please note that, as opposed to structs, it does not require a trailing comma, but allows it.
+The RON version looks pretty much the same, but the name is optional.
 
 ### Examples
 
@@ -96,7 +96,7 @@ TupleStruct(3.4, false, "Hey there!")
 
 ## Optionals
 
-What serde describes as optional is just the representation of Rust's `Option`. RON agains stays very close to Rust, so it's just `Some(Value)` or `None`.
+What serde describes as optional is just the representation of Rust's `Option`. RON again stays very close to Rust, so it's just `Some(Value)` or `None`.
 
 ### Examples
 
@@ -110,7 +110,7 @@ None
 
 ## Lists
 
-Collections of values with a variable element number are represented with `[` and `]` around them, separated by commas. A trailing comma is required. Please note that serde handles fixed-size arrays as tuples, so this section is only valid for types like `&[u32]` and `Vec<bool>`, but not for `[f32; 3]`.
+Collections of values with a variable element number are represented with `[` and `]` around them, separated by commas. Please note that serde handles fixed-size arrays as tuples, so this section is only valid for types like `&[u32]` and `Vec<bool>`, but not for `[f32; 3]`.
 
 Lists are homogeneous, so all elements have the same type.
 
@@ -133,7 +133,7 @@ Lists are homogeneous, so all elements have the same type.
 
 ## Maps
 
-A map looks similar to a struct, but the keys are also values instead of identifiers. So a trailing comma is required and the brackets for a map are `{` and `}`.
+A map looks similar to a struct, but the keys are also values instead of identifiers. The brackets for a map are `{` and `}`.
 
 ### Examples
 
