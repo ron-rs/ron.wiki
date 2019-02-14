@@ -10,3 +10,4 @@ All issues that suggested an alternative format instead of RON have been archive
 * [HJSON](https://github.com/ron-rs/ron/issues/43)
 * [Rust-Value](https://github.com/ron-rs/ron/issues/51)
 * [libconfig](https://github.com/ron-rs/ron/issues/101)
+* [s-expressions](https://github.com/ron-rs/ron/issues/139)
