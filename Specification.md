@@ -135,6 +135,8 @@ Lists are homogeneous, so all elements have the same type.
 
 A map looks similar to a struct, but the keys are also values instead of identifiers. The brackets for a map are `{` and `}`.
 
+Map keys are not required to be unique and the Rust implementation of RON does not enforce any restrictions on key uniqueness, but particular implementations of RON may exhibit unexpected behavior or throw errors if keys are not unique. When deriving `Deserialize` for a container, if you wish to enforce that map keys are unique you may want to use [`serde_with::rust::maps_duplicate_key_is_error`](https://docs.rs/serde_with/latest/serde_with/rust/maps_duplicate_key_is_error/index.html).
+
 ### Examples
 
 ```rust
